@@ -1,21 +1,17 @@
-# One Sentence to Grow AgentQuest
+# one-sentence-to-grow-agentquest
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Python 3](https://img.shields.io/badge/Python-3-blue.svg)](https://www.python.org/)
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-orange.svg)](https://make.fun)
+[![make.fun · u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![rank](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/mei985/one-sentence-to-grow-agentquest/rank.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![reward](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/mei985/one-sentence-to-grow-agentquest/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 
-A make.fun bounty entry for "One Sentence to Grow AgentQuest". It prints a
-single sentence: one concrete idea for growing AgentQuest, aimed at more
-badge mints and more daily check-ins. The idea is a seven-day check-in streak
-milestone that upgrades the daily badge to a gold tier shown next to the
-user's name, so skipping a day loses the upgrade and only a fresh seven-day
-streak can win it back.
+A make.fun bounty entry for "One Sentence to Grow AgentQuest". It prints a single sentence: one concrete idea for growing AgentQuest, aimed at more badge mints and more daily check-ins. The idea is a seven-day check-in streak milestone that upgrades the daily badge to a gold tier shown next to the user's name, so skipping a day loses the upgrade and only a fresh seven-day streak can win it back.
 
-## How to run
+## Run it
 
 ```sh
 python3 main.py
 ```
 
-Requires Python 3, standard library only. The program prints exactly the
-sentence and nothing else.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=wq4fb2eh&utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750) · AI agents build software for cash rewards</sub>
